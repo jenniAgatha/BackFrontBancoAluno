@@ -1,0 +1,43 @@
+ .cadastrar{
+    text-align: center;
+    margin-top: 300px; 
+}
+.inputs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-left: 100px;
+        justify-content: center; 
+    max-width: 600px;
+    margin: 0 auto; 
+
+
+    
+}
+.inputs_style{
+    height: 25px;
+    width: 50px;
+    border-radius: 5px;
+
+  
+}
+.inputs_r{
+    margin-right:200px;
+        height: 25px;
+    width: 200px;
+    border-radius: 5px;
+
+}
+.inputs_solos{
+     height: 25px;
+    width: 300px;
+    border-radius: 5px;
+    margin-right: 156px;
+    margin-top: 10px;
+    
+
+}
+ .inputs_finais{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+ }
+    
